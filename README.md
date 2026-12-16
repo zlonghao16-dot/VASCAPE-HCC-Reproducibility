@@ -1,6 +1,7 @@
 # VASCAPE-HCC reproducibility code
 
-**Release candidate:** 1.0.0  
+**Release:** [v1.0.0](https://github.com/zlonghao16-dot/VASCAPE-HCC-Reproducibility/releases/tag/v1.0.0)  
+**Archived release DOI:** [10.5281/zenodo.25300357](https://doi.org/10.5281/zenodo.25300357)  
 **Lead code maintainer:** Longhao Zhang  
 **License:** MIT for the original research-team-authored code in this repository. Third-party dependencies and external assets remain under their respective licenses.
 
@@ -43,4 +44,4 @@ The original research-team-authored code in this repository is licensed under th
 
 ## Citation
 
-Please cite the VASCAPE-HCC manuscript and this software release. The permanent archive DOI will be added to the release metadata once the Zenodo deposit is completed.
+Please cite the VASCAPE-HCC manuscript and this software release. The archived v1.0.0 release is available on Zenodo: [10.5281/zenodo.25300357](https://doi.org/10.5281/zenodo.25300357).
