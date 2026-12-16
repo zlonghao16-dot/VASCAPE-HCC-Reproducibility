@@ -1,0 +1,9 @@
+category,number_of_excluded_items,public_handling
+Patient-derived inputs / restricted clinical or cell-level data,234,Underlying assets excluded; access governed by source repository/institutional/data-use terms.
+Third-party model assets / licensed dependencies,11,Excluded pending license and redistribution-rights review.
+Internal audit/provenance and archive records,146,Internal or non-canonical records retained in private audit archive.
+Raw imaging / spatial assets and related workflows,11,Underlying assets excluded; access governed by source repository/institutional/data-use terms.
+"Manuscript, figure, renderer and artwork assets",74,Artwork and renderer content excluded from code-only package.
+LOCAL_ONLY or non-portable workflows,6,Excluded pending portability and data-rights review.
+"Historical, duplicate, incomplete or non-canonical candidates",16,Internal or non-canonical records retained in private audit archive.
+Other excluded source/data/document items,2,Internal or non-canonical records retained in private audit archive.

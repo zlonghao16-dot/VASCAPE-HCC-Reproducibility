@@ -1,0 +1,44 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+renv/library/
+renv/staging/
+.conda/
+.venv/
+__pycache__/
+*.py[cod]
+*.RData
+*.rds
+*.RDS
+*.h5
+*.h5ad
+*.svs
+*.tif
+*.tiff
+data/private/
+data/controlled_access/
+secrets.env
+.env
+
+# Local / patient-level / large source data
+/data/raw/
+/data/private/
+*.Rds
+*.ndpi
+*.ome.tif
+*.czi
+*.ai
+*.psd
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local workstation paths and run outputs
+*.log
+.DS_Store
+Thumbs.db
+
+# Local reproducibility / smoke-test outputs
+/reproducibility/local_runs/
