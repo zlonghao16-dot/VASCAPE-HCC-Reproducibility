@@ -1,9 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite the VASCAPE-HCC manuscript and this software release. Add the Zenodo DOI after the archive is published."
+message: "Please cite the VASCAPE-HCC manuscript and this software release."
 title: "VASCAPE-HCC reproducibility code"
 version: "1.0.0"
+doi: "10.5281/zenodo.25300357"
+repository-code: "https://github.com/zlonghao16-dot/VASCAPE-HCC-Reproducibility"
 date-released: 2026-12-16
 authors:
   - name: "VASCAPE-HCC Research Team"
 contact:
-  name: "Longhao Zhang"
+  - given-names: "Longhao"
+    family-names: "Zhang"
