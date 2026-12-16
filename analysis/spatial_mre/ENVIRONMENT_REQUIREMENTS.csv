@@ -1,0 +1,8 @@
+component,reference_version,required_for_mre,provenance_note
+R,4.5.2,yes,Observed successful Tumor1 MRE runtime; Windows 11 x64 UCRT
+Seurat,5.6.0,yes,Observed attached package version in archived successful Tumor1 MRE sessionInfo
+SeuratObject,5.4.0,yes,Observed attached package version in archived successful Tumor1 MRE sessionInfo
+Matrix,1.7-5,yes,Observed attached package version in archived successful Tumor1 MRE sessionInfo
+data.table,1.18.4,yes,Observed attached package version in archived successful Tumor1 MRE sessionInfo
+digest,0.6.39,yes,Observed attached package version in archived successful Tumor1 MRE sessionInfo
+sp,2.2-3,observed_transitive,Observed attached package version in archived successful Tumor1 MRE sessionInfo; installed as a Seurat dependency

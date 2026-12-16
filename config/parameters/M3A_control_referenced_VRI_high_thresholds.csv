@@ -1,0 +1,3 @@
+score,reference,quantile,threshold,source_table,source_section
+VRI_EC_core,Pooled Adjacent spots,0.95,0.3207761,Supplementary Table S4,B
+VRI_full50,Pooled Adjacent spots,0.95,0.300963,Supplementary Table S4,B

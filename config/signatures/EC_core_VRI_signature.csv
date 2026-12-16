@@ -1,0 +1,27 @@
+gene,VRI_arm,EC_core_pass,signature_id,source_table,source_section
+PLVAP,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+CXorf36,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+ESM1,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+F2RL3,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+IL3RA,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+ITGA6,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+COL15A1,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+VWA1,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+RBP7,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+RGCC,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+CDH13,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+COL4A1,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+CAPN2,TEC,TRUE,EC_core_VRI,Supplementary Table S2,B
+TEK,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+GPM6A,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+LIFR,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+TGFBR3,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+SELP,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+PTGIS,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+PLSCR4,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+MEIS2,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+ST6GAL1,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+NTN4,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+TFPI,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+RBP1,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
+TIMP1,HOME,TRUE,EC_core_VRI,Supplementary Table S2,B
