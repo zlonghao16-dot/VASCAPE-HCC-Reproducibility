@@ -1,77 +1,46 @@
-# VASCAPE-HCC Reproducibility — Public Code Candidate v0.7
+# VASCAPE-HCC reproducibility code
 
-**Status: PRE-RELEASE CANDIDATE ONLY. Not publicly released. No license has been assigned.**
+**Release candidate:** 1.0.0  
+**Lead code maintainer:** Longhao Zhang  
+**Intended license:** MIT (selected by the research team; formal copyright attribution and operative license file are pending).
 
-This curated candidate was derived from the private Revision 7.2 M8-1 Repository v1.3.0 via the previously assembled v0.1 selection. It is intended for author/rights review and technical validation; it is not yet authorized for public redistribution.
+This repository contains a curated set of 26 research-team-authored R/Python analysis scripts, frozen signature and parameter definitions, selected workflow environment exports, and a minimal reproducible example (MRE) for the VASCAPE-HCC study.
 
-## Scope
+## Scope and reproducibility boundaries
 
-The package contains selected recovered analysis scripts, frozen signatures and parameter definitions, selected Python environment specifications, and a portable M3A single-section MRE entry point. It excludes patient-level inputs, raw/processed RDS objects, WSI/Visium images, private source archives, and third-party artwork/model weights whose redistribution rights are not established.
+This is a curated code release, not a complete end-to-end data package. The repository does not contain patient-level data, private Seurat objects, raw WSI/Visium images, clinical input tables, or third-party model weights.
 
-## Important reproducibility boundaries
+- **M3A single-section MRE:** starts from an already processed Seurat RDS and frozen scaling/signature inputs that are not distributed here. A successful Tumor1 run covered 1,078 spots; both VRI vectors reconciled to the locked values within the prespecified 1e-8 tolerance. This does not regenerate raw Visium processing, the pooled scaling reference, or manuscript figures.
+- **M6A2R:** the historical clean-session replay reproduced 11/11 registered statistical output hashes using R 4.5.2. The patient-level 60-case input is restricted and is not included. The path-portable candidate copy in this repository has not itself been rerun; see the source transformation record.
+- **Other workflows:** scripts and frozen definitions are provided where recovered. Their presence does not imply that every workflow has been independently clean-installed or executed from raw inputs.
+- **Figure provenance:** exact original renderers/Illustrator sources remain unresolved for some current figure composites. This repository does not claim full end-to-end recreation of every manuscript panel.
 
-- The M3A MRE begins from an already processed Seurat RDS and a frozen pooled scaling reference. Neither input is bundled. It is not a raw-Visium-to-final-figure end-to-end reproduction.
-- The M6A2R clean-replay script requires the restricted 60-case input file, which is not bundled.
-- The non-equivalent exploratory M2A 12-provisional-state/7-module candidate is excluded; it is not the source of current S1-D.
-- Some workflows depend on restricted or externally obtained inputs. Each script's README and the rights/data register must be consulted before execution or redistribution.
-- The current manuscript's figure artwork and all historical/candidate figure renderers have been removed from this public-code candidate. No figure source in this package is certified as the exact renderer for every current manuscript panel.
-- Figure 3 remains the author-approved A–E version without a footer. Original Supplementary Figure S4 remains the author-approved 14-section A–F version. This package contains no figure artwork and does not authorize rerendering.
-- Portable path copies use `VASCAPE_PROJECT_ROOT` where documented. Path-only edits have not been execution-tested for every workflow. Original and candidate hashes are recorded in `SOURCE_CODE_TRANSFORMATION_REGISTER.csv`.
-- Known incomplete, superseded, duplicate and renderer-only files removed from v0.1 are listed in `DEFERRED_SOURCE_REGISTER.csv`.
+## Repository layout
 
-## Contents
+- `analysis/`: selected analysis scripts and workflow-specific instructions.
+- `config/signatures/`: frozen Full50, EC-core and RMP gene signatures.
+- `config/parameters/`: frozen scoring/model parameters and upstream parameter lineage.
+- `environments/Python/`: selected exported Python environment specifications. These are workflow snapshots, not proof of successful clean installation on another computer.
+- `tests/`: MRE smoke-test entry point.
+- `manifests/`: source-candidate package hash manifest and source transformation register.
+- `docs/`: data-access and reproducibility notes.
 
-- `analysis/`: selected recovered analysis scripts and MRE documentation.
-- `config/signatures/`: frozen Full50, EC-core and RMP signature definitions.
-- `config/parameters/`: frozen model/scoring definitions.
-- `environments/`: selected Python conda environment YAMLs and explanatory READMEs.
-- `SOURCE_CODE_TRANSFORMATION_REGISTER.csv`: original/candidate hashes and transformation types for retained files.
-- `EXCLUDED_CONTENT_SUMMARY.csv`: aggregate summary of excluded content; detailed private source-path inventory is not distributed.
-- `DEFERRED_SOURCE_REGISTER.csv`: v0.1 items removed from this curated candidate and reasons.
-- `RIGHTS_AND_AUTHORS_REVIEW.csv`: ownership, third-party and data-use review status; no permission is presumed.
-- `CODE_OWNER_CONFIRMATION_TEMPLATE.md`: optional contributor/code-owner confirmation template; institutional approval is conditional on applicable policy or contract, not presumed.
-- `PUBLIC_RELEASE_GATES.md`: remaining technical and rights gates.
+## Data access and privacy
 
-## License and authorization
+Patient-level and controlled-access inputs are intentionally excluded. Public GEO/TCGA data should be obtained from their original repositories using the accessions and terms specified in the manuscript and workflow documentation. Do not upload patient-level inputs, private RDS files, raw imaging assets, credentials, or model weights to this repository.
 
-No license has been selected. No public redistribution permission is asserted. Copyright and ownership remain with the respective authors, employers/institutions, and third-party rights holders as applicable. A license must not be added until the code ownership, contributor permissions, institutional obligations (if any), and third-party terms are reviewed.
+## Environment notes
 
-## Before public release
+The Python YAML files are cleaned exports from the recorded workflow environments. They are provided as reference specifications; they have not all been independently restored in a clean environment. No single project-wide `renv.lock` is claimed. See each workflow README for specific requirements and limitations.
 
-1. Confirm code authorship/contributors and whether any employment, grant, collaboration or institutional IP terms apply.
-2. Obtain permissions from all relevant code owners/contributors for the exact release manifest.
-3. Review all text, scripts, signatures and outputs for privacy, restricted data references, credentials and local paths.
-4. Complete workflow-specific clean-install tests and syntax/runtime validation of the path-refactored scripts.
-5. Verify the upstream terms for GEO/TCGA-derived content, Python packages, UNI model references and any remaining third-party assets.
-6. Select an appropriate license only after ownership and third-party rights review.
-7. Freeze the exact release commit and archive it with Zenodo only after all blocking gates pass.
+## Figures protected by the authors
 
-No GitHub public repository or Zenodo DOI has been created by this build.
+Figure 3 remains the approved A–E version without a footer. Supplementary Figure S4 remains the original approved 14-section A–F version. No manuscript artwork or figure renderer is included in this repository, and this code release does not authorize changes to the locked figures.
 
+## License
 
-## Protected manuscript artwork
-This code candidate does not authorize modification or redistribution of manuscript artwork. Figure 3 remains the approved A-E version without a footer. Supplementary Figure S4 remains the original approved 14-section A-F version. No figure files are included in this candidate package.
+The research team has selected MIT as the intended license for the original analysis scripts. The operative `LICENSE` file will be added after the copyright-holder attribution is finalized. Until that file is present, no open-source license grant is made by this repository.
 
+## Citation
 
-## Code maintenance
-Lead Code Maintainer: Longhao Zhang. This is a technical-maintenance appointment and does not transfer copyright or independently authorize licensing or public release.
-
-
-## Final technical audit (v0.7)
-The curated package passed archive/manifest integrity checks, source-origin hash reconciliation, Python AST parsing and static workstation-path/credential scans. R parser execution and clean environment restores were not available in the build environment; see `FINAL_TECHNICAL_AUDIT_v0.7.md` for exact limits and remaining blockers.
-
-
-## Execution evidence boundaries (v0.7)
-See `SCRIPT_EXECUTION_EVIDENCE_v0.7.csv`. The real Tumor1 MRE candidate hash matches the executed script. The M6A2R 11/11 clean-replay evidence applies to the earlier 29,007-byte script hash, not the further path-refactored copy included here; the included copy has not itself been rerun.
-
-
-## Maintainer review
-Longhao Zhang reviewed `SCRIPT_EXECUTION_EVIDENCE_v0.7.csv` and `DEPENDENCY_RUNTIME_FLAGS_v0.7.csv` on 2026-12-16. The user confirms the review passed without requested changes. This closes the maintainer review of these two registers; it does not itself grant a software license or public-release authorization.
-
-
-## License status
-MIT has been selected as the intended license for the 26 original R/Python analysis scripts, conditional on confirmation and consent of all relevant rightsholders. This candidate is not yet MIT-licensed. See `LICENSE_SELECTION_AND_APPROVAL_STATUS_v0.9.md` and `LICENSE_MIT_DRAFT_NOT_EFFECTIVE.txt`.
-
-
-## License and release status
-MIT is the intended license. The user confirms that the research-team contributors to the 26 original R/Python scripts agree to license their respective contributions under MIT. Named copyright-holder attribution and final rights checks remain pending; this candidate is not yet under an operative MIT license and has not been publicly released.
+Please cite the VASCAPE-HCC manuscript and, once archived, this software release using the DOI in the final `CITATION.cff` and Zenodo record. The DOI has not yet been assigned.

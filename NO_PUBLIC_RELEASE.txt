@@ -1,1 +1,0 @@
-PRE-RELEASE CANDIDATE ONLY. No public GitHub repository or Zenodo DOI exists. Do not upload publicly until all PUBLIC_RELEASE_GATES.md items are closed and the exact manifest is approved.
