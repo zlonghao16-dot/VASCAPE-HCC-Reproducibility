@@ -2,7 +2,7 @@
 
 **Release candidate:** 1.0.0  
 **Lead code maintainer:** Longhao Zhang  
-**Intended license:** MIT (selected by the research team; formal copyright attribution and operative license file are pending).
+**License:** MIT for the original research-team-authored code in this repository. Third-party dependencies and external assets remain under their respective licenses.
 
 This repository contains a curated set of 26 research-team-authored R/Python analysis scripts, frozen signature and parameter definitions, selected workflow environment exports, and a minimal reproducible example (MRE) for the VASCAPE-HCC study.
 
@@ -31,7 +31,7 @@ Patient-level and controlled-access inputs are intentionally excluded. Public GE
 
 ## Environment notes
 
-The Python YAML files are cleaned exports from the recorded workflow environments. They are provided as reference specifications; they have not all been independently restored in a clean environment. No single project-wide `renv.lock` is claimed. See each workflow README for specific requirements and limitations.
+The Python YAML files are workflow-specific exports. They are provided as reference specifications; they have not all been independently restored in a clean environment. No single project-wide `renv.lock` is claimed. See each workflow README for specific requirements and limitations.
 
 ## Figures protected by the authors
 
@@ -39,8 +39,8 @@ Figure 3 remains the approved A–E version without a footer. Supplementary Figu
 
 ## License
 
-The research team has selected MIT as the intended license for the original analysis scripts. The operative `LICENSE` file will be added after the copyright-holder attribution is finalized. Until that file is present, no open-source license grant is made by this repository.
+The original research-team-authored code in this repository is licensed under the MIT License; see [LICENSE](LICENSE). Third-party dependencies, datasets, model weights and other external assets are not relicensed by this notice and remain subject to their respective terms.
 
 ## Citation
 
-Please cite the VASCAPE-HCC manuscript and, once archived, this software release using the DOI in the final `CITATION.cff` and Zenodo record. The DOI has not yet been assigned.
+Please cite the VASCAPE-HCC manuscript and this software release. The permanent archive DOI will be added to the release metadata once the Zenodo deposit is completed.
