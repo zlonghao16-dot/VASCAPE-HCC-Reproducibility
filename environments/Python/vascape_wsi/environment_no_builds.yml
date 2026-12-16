@@ -1,8 +1,6 @@
 name: vascape_wsi
 channels:
   - conda-forge
-Learn more: https://docs.conda.io/projects/conda/en/stable/user-guide/configuration/pip-interoperability.html
-  warnings.warn(warning, CondaExportWarning)
 dependencies:
   - _libavif_api=1.4.2
   - aom=3.14.1
